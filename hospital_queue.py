@@ -177,10 +177,10 @@ def change_priority_flow(queue: HospitalQueue) -> None:
 
 
 def seed_demo_data(queue: HospitalQueue) -> None:
-    queue.add_patient("Ravi Kumar", 47, "Chest pain", "critical")
-    queue.add_patient("Anita Sharma", 31, "Routine fever", "normal")
-    queue.add_patient("Meera Singh", 64, "Accident trauma", "emergency")
-    queue.add_patient("Ishaan Das", 9, "Breathing difficulty", "emergency")
+    queue.add_patient("Bhumi Ojha", 21, "Chest pain", "critical")
+    queue.add_patient("Debopriyo Maity", 20, "Routine fever", "normal")
+    queue.add_patient("Devesh Sureka", 19, "Accident trauma", "emergency")
+    queue.add_patient("Amisa Agarwal", 19, "Breathing difficulty", "emergency")
 
 
 def run_demo() -> None:
